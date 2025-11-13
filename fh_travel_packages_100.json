@@ -1,0 +1,602 @@
+[
+    {
+        "title": "Swat Mountain Hike Package 1",
+        "description": "Enjoy a 4 days mountain hike in Swat with exciting activities, sightseeing, and local experiences.",
+        "price": 20623,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Islamabad Mountain Hike Package 2",
+        "description": "Enjoy a 5 days mountain hike in Islamabad with exciting activities, sightseeing, and local experiences.",
+        "price": 31108,
+        "duration": "5 Days"
+    },
+    {
+        "title": "Peshawar Relaxation Retreat Package 3",
+        "description": "Enjoy a 3 days relaxation retreat in Peshawar with exciting activities, sightseeing, and local experiences.",
+        "price": 19872,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Murree City Tour Package 4",
+        "description": "Enjoy a 1 day city tour in Murree with exciting activities, sightseeing, and local experiences.",
+        "price": 39900,
+        "duration": "1 Day"
+    },
+    {
+        "title": "Multan Sightseeing Package 5",
+        "description": "Enjoy a 4 days sightseeing in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 93892,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Multan Cultural Experience Package 6",
+        "description": "Enjoy a 4 days cultural experience in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 70374,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Karachi Cultural Experience Package 7",
+        "description": "Enjoy a 7 days cultural experience in Karachi with exciting activities, sightseeing, and local experiences.",
+        "price": 28908,
+        "duration": "7 Days"
+    },
+    {
+        "title": "Multan Cultural Experience Package 8",
+        "description": "Enjoy a 7 days cultural experience in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 24355,
+        "duration": "7 Days"
+    },
+    {
+        "title": "Multan Sightseeing Package 9",
+        "description": "Enjoy a 7 days sightseeing in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 37462,
+        "duration": "7 Days"
+    },
+    {
+        "title": "Skardu Sightseeing Package 10",
+        "description": "Enjoy a 3 days sightseeing in Skardu with exciting activities, sightseeing, and local experiences.",
+        "price": 19920,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Hunza Historical Tour Package 11",
+        "description": "Enjoy a 7 days historical tour in Hunza with exciting activities, sightseeing, and local experiences.",
+        "price": 96210,
+        "duration": "7 Days"
+    },
+    {
+        "title": "Karachi Historical Tour Package 12",
+        "description": "Enjoy a 3 days historical tour in Karachi with exciting activities, sightseeing, and local experiences.",
+        "price": 94702,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Skardu Cultural Experience Package 13",
+        "description": "Enjoy a 4 days cultural experience in Skardu with exciting activities, sightseeing, and local experiences.",
+        "price": 55502,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Karachi City Tour Package 14",
+        "description": "Enjoy a 2 days city tour in Karachi with exciting activities, sightseeing, and local experiences.",
+        "price": 87722,
+        "duration": "2 Days"
+    },
+    {
+        "title": "Murree Beach Trip Package 15",
+        "description": "Enjoy a 6 days beach trip in Murree with exciting activities, sightseeing, and local experiences.",
+        "price": 28874,
+        "duration": "6 Days"
+    },
+    {
+        "title": "Multan Beach Trip Package 16",
+        "description": "Enjoy a 7 days beach trip in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 54782,
+        "duration": "7 Days"
+    },
+    {
+        "title": "Gilgit Weekend Getaway Package 17",
+        "description": "Enjoy a 3 days weekend getaway in Gilgit with exciting activities, sightseeing, and local experiences.",
+        "price": 27097,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Hunza Weekend Getaway Package 18",
+        "description": "Enjoy a 7 days weekend getaway in Hunza with exciting activities, sightseeing, and local experiences.",
+        "price": 31853,
+        "duration": "7 Days"
+    },
+    {
+        "title": "Multan Mountain Hike Package 19",
+        "description": "Enjoy a 4 days mountain hike in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 72024,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Multan City Tour Package 20",
+        "description": "Enjoy a 5 days city tour in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 36781,
+        "duration": "5 Days"
+    },
+    {
+        "title": "Multan Mountain Hike Package 21",
+        "description": "Enjoy a 1 day mountain hike in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 29844,
+        "duration": "1 Day"
+    },
+    {
+        "title": "Gilgit Weekend Getaway Package 22",
+        "description": "Enjoy a 1 day weekend getaway in Gilgit with exciting activities, sightseeing, and local experiences.",
+        "price": 17459,
+        "duration": "1 Day"
+    },
+    {
+        "title": "Peshawar Historical Tour Package 23",
+        "description": "Enjoy a 4 days historical tour in Peshawar with exciting activities, sightseeing, and local experiences.",
+        "price": 44666,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Gilgit Sightseeing Package 24",
+        "description": "Enjoy a 1 day sightseeing in Gilgit with exciting activities, sightseeing, and local experiences.",
+        "price": 27289,
+        "duration": "1 Day"
+    },
+    {
+        "title": "Swat City Tour Package 25",
+        "description": "Enjoy a 7 days city tour in Swat with exciting activities, sightseeing, and local experiences.",
+        "price": 32388,
+        "duration": "7 Days"
+    },
+    {
+        "title": "Lahore Relaxation Retreat Package 26",
+        "description": "Enjoy a 2 days relaxation retreat in Lahore with exciting activities, sightseeing, and local experiences.",
+        "price": 93222,
+        "duration": "2 Days"
+    },
+    {
+        "title": "Multan Cultural Experience Package 27",
+        "description": "Enjoy a 6 days cultural experience in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 73010,
+        "duration": "6 Days"
+    },
+    {
+        "title": "Islamabad Sightseeing Package 28",
+        "description": "Enjoy a 3 days sightseeing in Islamabad with exciting activities, sightseeing, and local experiences.",
+        "price": 18721,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Murree Cultural Experience Package 29",
+        "description": "Enjoy a 1 day cultural experience in Murree with exciting activities, sightseeing, and local experiences.",
+        "price": 34296,
+        "duration": "1 Day"
+    },
+    {
+        "title": "Gilgit Historical Tour Package 30",
+        "description": "Enjoy a 4 days historical tour in Gilgit with exciting activities, sightseeing, and local experiences.",
+        "price": 44171,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Peshawar Sightseeing Package 31",
+        "description": "Enjoy a 7 days sightseeing in Peshawar with exciting activities, sightseeing, and local experiences.",
+        "price": 92784,
+        "duration": "7 Days"
+    },
+    {
+        "title": "Gilgit Mountain Hike Package 32",
+        "description": "Enjoy a 3 days mountain hike in Gilgit with exciting activities, sightseeing, and local experiences.",
+        "price": 15748,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Multan Beach Trip Package 33",
+        "description": "Enjoy a 5 days beach trip in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 32417,
+        "duration": "5 Days"
+    },
+    {
+        "title": "Skardu City Tour Package 34",
+        "description": "Enjoy a 2 days city tour in Skardu with exciting activities, sightseeing, and local experiences.",
+        "price": 98743,
+        "duration": "2 Days"
+    },
+    {
+        "title": "Hunza Adventure Package 35",
+        "description": "Enjoy a 4 days adventure in Hunza with exciting activities, sightseeing, and local experiences.",
+        "price": 88010,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Peshawar Adventure Package 36",
+        "description": "Enjoy a 3 days adventure in Peshawar with exciting activities, sightseeing, and local experiences.",
+        "price": 48608,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Gilgit Cultural Experience Package 37",
+        "description": "Enjoy a 6 days cultural experience in Gilgit with exciting activities, sightseeing, and local experiences.",
+        "price": 28464,
+        "duration": "6 Days"
+    },
+    {
+        "title": "Hunza Adventure Package 38",
+        "description": "Enjoy a 6 days adventure in Hunza with exciting activities, sightseeing, and local experiences.",
+        "price": 37478,
+        "duration": "6 Days"
+    },
+    {
+        "title": "Islamabad Relaxation Retreat Package 39",
+        "description": "Enjoy a 3 days relaxation retreat in Islamabad with exciting activities, sightseeing, and local experiences.",
+        "price": 29717,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Multan Food Tour Package 40",
+        "description": "Enjoy a 2 days food tour in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 85187,
+        "duration": "2 Days"
+    },
+    {
+        "title": "Lahore Relaxation Retreat Package 41",
+        "description": "Enjoy a 7 days relaxation retreat in Lahore with exciting activities, sightseeing, and local experiences.",
+        "price": 17439,
+        "duration": "7 Days"
+    },
+    {
+        "title": "Swat Beach Trip Package 42",
+        "description": "Enjoy a 3 days beach trip in Swat with exciting activities, sightseeing, and local experiences.",
+        "price": 88864,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Swat Weekend Getaway Package 43",
+        "description": "Enjoy a 3 days weekend getaway in Swat with exciting activities, sightseeing, and local experiences.",
+        "price": 72462,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Swat Historical Tour Package 44",
+        "description": "Enjoy a 3 days historical tour in Swat with exciting activities, sightseeing, and local experiences.",
+        "price": 88138,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Karachi Mountain Hike Package 45",
+        "description": "Enjoy a 5 days mountain hike in Karachi with exciting activities, sightseeing, and local experiences.",
+        "price": 81970,
+        "duration": "5 Days"
+    },
+    {
+        "title": "Lahore Sightseeing Package 46",
+        "description": "Enjoy a 2 days sightseeing in Lahore with exciting activities, sightseeing, and local experiences.",
+        "price": 50161,
+        "duration": "2 Days"
+    },
+    {
+        "title": "Islamabad Beach Trip Package 47",
+        "description": "Enjoy a 5 days beach trip in Islamabad with exciting activities, sightseeing, and local experiences.",
+        "price": 37008,
+        "duration": "5 Days"
+    },
+    {
+        "title": "Karachi Sightseeing Package 48",
+        "description": "Enjoy a 3 days sightseeing in Karachi with exciting activities, sightseeing, and local experiences.",
+        "price": 29615,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Murree Mountain Hike Package 49",
+        "description": "Enjoy a 2 days mountain hike in Murree with exciting activities, sightseeing, and local experiences.",
+        "price": 98315,
+        "duration": "2 Days"
+    },
+    {
+        "title": "Karachi Historical Tour Package 50",
+        "description": "Enjoy a 1 day historical tour in Karachi with exciting activities, sightseeing, and local experiences.",
+        "price": 57740,
+        "duration": "1 Day"
+    },
+    {
+        "title": "Swat Weekend Getaway Package 51",
+        "description": "Enjoy a 5 days weekend getaway in Swat with exciting activities, sightseeing, and local experiences.",
+        "price": 93981,
+        "duration": "5 Days"
+    },
+    {
+        "title": "Islamabad Relaxation Retreat Package 52",
+        "description": "Enjoy a 6 days relaxation retreat in Islamabad with exciting activities, sightseeing, and local experiences.",
+        "price": 27331,
+        "duration": "6 Days"
+    },
+    {
+        "title": "Gilgit City Tour Package 53",
+        "description": "Enjoy a 2 days city tour in Gilgit with exciting activities, sightseeing, and local experiences.",
+        "price": 67849,
+        "duration": "2 Days"
+    },
+    {
+        "title": "Hunza Cultural Experience Package 54",
+        "description": "Enjoy a 4 days cultural experience in Hunza with exciting activities, sightseeing, and local experiences.",
+        "price": 87544,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Peshawar Historical Tour Package 55",
+        "description": "Enjoy a 5 days historical tour in Peshawar with exciting activities, sightseeing, and local experiences.",
+        "price": 92463,
+        "duration": "5 Days"
+    },
+    {
+        "title": "Murree Mountain Hike Package 56",
+        "description": "Enjoy a 1 day mountain hike in Murree with exciting activities, sightseeing, and local experiences.",
+        "price": 98750,
+        "duration": "1 Day"
+    },
+    {
+        "title": "Skardu Beach Trip Package 57",
+        "description": "Enjoy a 4 days beach trip in Skardu with exciting activities, sightseeing, and local experiences.",
+        "price": 27638,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Hunza Relaxation Retreat Package 58",
+        "description": "Enjoy a 1 day relaxation retreat in Hunza with exciting activities, sightseeing, and local experiences.",
+        "price": 21263,
+        "duration": "1 Day"
+    },
+    {
+        "title": "Multan Weekend Getaway Package 59",
+        "description": "Enjoy a 1 day weekend getaway in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 22926,
+        "duration": "1 Day"
+    },
+    {
+        "title": "Peshawar Historical Tour Package 60",
+        "description": "Enjoy a 3 days historical tour in Peshawar with exciting activities, sightseeing, and local experiences.",
+        "price": 80984,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Swat Mountain Hike Package 61",
+        "description": "Enjoy a 2 days mountain hike in Swat with exciting activities, sightseeing, and local experiences.",
+        "price": 90408,
+        "duration": "2 Days"
+    },
+    {
+        "title": "Murree Sightseeing Package 62",
+        "description": "Enjoy a 6 days sightseeing in Murree with exciting activities, sightseeing, and local experiences.",
+        "price": 20402,
+        "duration": "6 Days"
+    },
+    {
+        "title": "Skardu Mountain Hike Package 63",
+        "description": "Enjoy a 4 days mountain hike in Skardu with exciting activities, sightseeing, and local experiences.",
+        "price": 16438,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Gilgit Mountain Hike Package 64",
+        "description": "Enjoy a 7 days mountain hike in Gilgit with exciting activities, sightseeing, and local experiences.",
+        "price": 89017,
+        "duration": "7 Days"
+    },
+    {
+        "title": "Murree Adventure Package 65",
+        "description": "Enjoy a 4 days adventure in Murree with exciting activities, sightseeing, and local experiences.",
+        "price": 87972,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Multan Mountain Hike Package 66",
+        "description": "Enjoy a 5 days mountain hike in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 26859,
+        "duration": "5 Days"
+    },
+    {
+        "title": "Karachi City Tour Package 67",
+        "description": "Enjoy a 4 days city tour in Karachi with exciting activities, sightseeing, and local experiences.",
+        "price": 51547,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Multan Relaxation Retreat Package 68",
+        "description": "Enjoy a 4 days relaxation retreat in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 52418,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Peshawar Relaxation Retreat Package 69",
+        "description": "Enjoy a 7 days relaxation retreat in Peshawar with exciting activities, sightseeing, and local experiences.",
+        "price": 79349,
+        "duration": "7 Days"
+    },
+    {
+        "title": "Skardu Relaxation Retreat Package 70",
+        "description": "Enjoy a 4 days relaxation retreat in Skardu with exciting activities, sightseeing, and local experiences.",
+        "price": 85881,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Hunza Mountain Hike Package 71",
+        "description": "Enjoy a 7 days mountain hike in Hunza with exciting activities, sightseeing, and local experiences.",
+        "price": 81473,
+        "duration": "7 Days"
+    },
+    {
+        "title": "Islamabad Relaxation Retreat Package 72",
+        "description": "Enjoy a 5 days relaxation retreat in Islamabad with exciting activities, sightseeing, and local experiences.",
+        "price": 57916,
+        "duration": "5 Days"
+    },
+    {
+        "title": "Lahore Mountain Hike Package 73",
+        "description": "Enjoy a 3 days mountain hike in Lahore with exciting activities, sightseeing, and local experiences.",
+        "price": 24575,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Murree Historical Tour Package 74",
+        "description": "Enjoy a 3 days historical tour in Murree with exciting activities, sightseeing, and local experiences.",
+        "price": 36098,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Swat Mountain Hike Package 75",
+        "description": "Enjoy a 4 days mountain hike in Swat with exciting activities, sightseeing, and local experiences.",
+        "price": 95500,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Karachi Sightseeing Package 76",
+        "description": "Enjoy a 7 days sightseeing in Karachi with exciting activities, sightseeing, and local experiences.",
+        "price": 71712,
+        "duration": "7 Days"
+    },
+    {
+        "title": "Islamabad Beach Trip Package 77",
+        "description": "Enjoy a 3 days beach trip in Islamabad with exciting activities, sightseeing, and local experiences.",
+        "price": 55190,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Peshawar Historical Tour Package 78",
+        "description": "Enjoy a 5 days historical tour in Peshawar with exciting activities, sightseeing, and local experiences.",
+        "price": 40975,
+        "duration": "5 Days"
+    },
+    {
+        "title": "Gilgit Cultural Experience Package 79",
+        "description": "Enjoy a 6 days cultural experience in Gilgit with exciting activities, sightseeing, and local experiences.",
+        "price": 18828,
+        "duration": "6 Days"
+    },
+    {
+        "title": "Gilgit Historical Tour Package 80",
+        "description": "Enjoy a 5 days historical tour in Gilgit with exciting activities, sightseeing, and local experiences.",
+        "price": 52343,
+        "duration": "5 Days"
+    },
+    {
+        "title": "Skardu Relaxation Retreat Package 81",
+        "description": "Enjoy a 2 days relaxation retreat in Skardu with exciting activities, sightseeing, and local experiences.",
+        "price": 50774,
+        "duration": "2 Days"
+    },
+    {
+        "title": "Swat Food Tour Package 82",
+        "description": "Enjoy a 7 days food tour in Swat with exciting activities, sightseeing, and local experiences.",
+        "price": 88480,
+        "duration": "7 Days"
+    },
+    {
+        "title": "Swat Adventure Package 83",
+        "description": "Enjoy a 1 day adventure in Swat with exciting activities, sightseeing, and local experiences.",
+        "price": 65212,
+        "duration": "1 Day"
+    },
+    {
+        "title": "Peshawar Mountain Hike Package 84",
+        "description": "Enjoy a 6 days mountain hike in Peshawar with exciting activities, sightseeing, and local experiences.",
+        "price": 65676,
+        "duration": "6 Days"
+    },
+    {
+        "title": "Skardu Sightseeing Package 85",
+        "description": "Enjoy a 4 days sightseeing in Skardu with exciting activities, sightseeing, and local experiences.",
+        "price": 95430,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Karachi City Tour Package 86",
+        "description": "Enjoy a 4 days city tour in Karachi with exciting activities, sightseeing, and local experiences.",
+        "price": 19526,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Hunza Beach Trip Package 87",
+        "description": "Enjoy a 1 day beach trip in Hunza with exciting activities, sightseeing, and local experiences.",
+        "price": 48236,
+        "duration": "1 Day"
+    },
+    {
+        "title": "Hunza Mountain Hike Package 88",
+        "description": "Enjoy a 2 days mountain hike in Hunza with exciting activities, sightseeing, and local experiences.",
+        "price": 22714,
+        "duration": "2 Days"
+    },
+    {
+        "title": "Peshawar Adventure Package 89",
+        "description": "Enjoy a 4 days adventure in Peshawar with exciting activities, sightseeing, and local experiences.",
+        "price": 89911,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Islamabad Food Tour Package 90",
+        "description": "Enjoy a 1 day food tour in Islamabad with exciting activities, sightseeing, and local experiences.",
+        "price": 90318,
+        "duration": "1 Day"
+    },
+    {
+        "title": "Multan Cultural Experience Package 91",
+        "description": "Enjoy a 7 days cultural experience in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 98622,
+        "duration": "7 Days"
+    },
+    {
+        "title": "Gilgit Food Tour Package 92",
+        "description": "Enjoy a 6 days food tour in Gilgit with exciting activities, sightseeing, and local experiences.",
+        "price": 36357,
+        "duration": "6 Days"
+    },
+    {
+        "title": "Swat City Tour Package 93",
+        "description": "Enjoy a 3 days city tour in Swat with exciting activities, sightseeing, and local experiences.",
+        "price": 89638,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Gilgit Adventure Package 94",
+        "description": "Enjoy a 6 days adventure in Gilgit with exciting activities, sightseeing, and local experiences.",
+        "price": 82857,
+        "duration": "6 Days"
+    },
+    {
+        "title": "Murree Mountain Hike Package 95",
+        "description": "Enjoy a 1 day mountain hike in Murree with exciting activities, sightseeing, and local experiences.",
+        "price": 22273,
+        "duration": "1 Day"
+    },
+    {
+        "title": "Multan Cultural Experience Package 96",
+        "description": "Enjoy a 2 days cultural experience in Multan with exciting activities, sightseeing, and local experiences.",
+        "price": 29749,
+        "duration": "2 Days"
+    },
+    {
+        "title": "Hunza Adventure Package 97",
+        "description": "Enjoy a 3 days adventure in Hunza with exciting activities, sightseeing, and local experiences.",
+        "price": 92524,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Murree Relaxation Retreat Package 98",
+        "description": "Enjoy a 4 days relaxation retreat in Murree with exciting activities, sightseeing, and local experiences.",
+        "price": 85203,
+        "duration": "4 Days"
+    },
+    {
+        "title": "Islamabad Relaxation Retreat Package 99",
+        "description": "Enjoy a 3 days relaxation retreat in Islamabad with exciting activities, sightseeing, and local experiences.",
+        "price": 46179,
+        "duration": "3 Days"
+    },
+    {
+        "title": "Peshawar Relaxation Retreat Package 100",
+        "description": "Enjoy a 5 days relaxation retreat in Peshawar with exciting activities, sightseeing, and local experiences.",
+        "price": 94463,
+        "duration": "5 Days"
+    }
+]

@@ -1,0 +1,54 @@
+{% extends "layout.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<!-- Hero Section -->
+<section class="text-center py-5 bg-white rounded-4 shadow-sm mb-5">
+  <h1 class="fw-bold text-primary mb-3">Explore the World with our Travel Company</h1>
+  <p class="lead text-muted mb-4">Find the best travel packages and make memories that last forever.</p>
+  <a href="/packages" class="btn btn-primary btn-lg px-4">View Packages</a>
+</section>
+
+<!-- Featured Packages -->
+<section class="mb-5">
+  <h2 class="text-center text-primary mb-4">Popular Destinations</h2>
+  <div class="row g-4">
+    {% for i in range(3) %}
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm">
+        <img src="{{ url_for('static', filename='images/trip' ~ i ~ '.jpg') }}" class="card-img-top" alt="Destination">
+        <div class="card-body">
+          <h5 class="card-title">Beautiful Place {{ i+1 }}</h5>
+          <p class="card-text text-muted">Experience the beauty and culture of this amazing destination.</p>
+          <a href="/packages" class="btn btn-outline-primary w-100">View Details</a>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="bg-white p-5 rounded-4 shadow-sm">
+  <h2 class="text-center text-primary mb-4">What Our Travelers Say</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="p-4 border rounded-4 shadow-sm">
+        <p class="text-muted">"Fantastic experience! Everything was well organized."</p>
+        <h6 class="fw-bold mt-3">- Sarah Ahmed</h6>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="p-4 border rounded-4 shadow-sm">
+        <p class="text-muted">"Great service and friendly team. Highly recommend!"</p>
+        <h6 class="fw-bold mt-3">- Ali Raza</h6>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="p-4 border rounded-4 shadow-sm">
+        <p class="text-muted">"A memorable trip! Everything was smooth and enjoyable."</p>
+        <h6 class="fw-bold mt-3">- Maria Khan</h6>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,81 @@
+{% extends "layout.html" %}
+{% block title %}Admin{% endblock %}
+{% block content %}
+<div class="container mt-5">
+  <h2 class="mb-4 text-center">🌍 FH Travels Admin Dashboard</h2>
+
+  <div class="row text-center">
+    <div class="col-md-3 mb-3">
+      <div class="card bg-primary text-white shadow">
+        <div class="card-body">
+          <h4>{{ total_users }}</h4>
+          <p>Registered Users</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-3">
+      <div class="card bg-success text-white shadow">
+        <div class="card-body">
+          <h4>{{ total_packages }}</h4>
+          <p>Travel Packages</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-3">
+      <div class="card bg-warning text-white shadow">
+        <div class="card-body">
+          <h4>{{ total_bookings }}</h4>
+          <p>Total Bookings</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-3">
+      <div class="card bg-danger text-white shadow">
+        <div class="card-body">
+          <h4>{{ total_messages }}</h4>
+          <p>Contact Messages</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="my-4">
+
+  <div class="text-center mb-4">
+    <a href="{{ url_for('add_package') }}" class="btn btn-outline-primary">
+      ➕ Add New Package
+    </a>
+  </div>
+
+  <h4>📅 Recent Bookings</h4>
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>User ID</th>
+        <th>Package ID</th>
+        <th>Date</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for booking in recent_bookings %}
+      <tr>
+        <td>{{ booking.id }}</td>
+        <td>{{ booking.user_id }}</td>
+        <td>{{ booking.package_id }}</td>
+        <td>{{ booking.booking_date.strftime('%Y-%m-%d') }}</td>
+        <td>{{ booking.status }}</td>
+      </tr>
+      {% else %}
+      <tr>
+        <td colspan="5" class="text-center text-muted">No bookings yet.</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

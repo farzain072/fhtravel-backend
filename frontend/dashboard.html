@@ -1,0 +1,58 @@
+{% extends "layout.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<h2 class="text-primary fw-bold mb-4">Welcome, {{ current_user.username }}!</h2>
+
+<div class="card border-0 shadow-sm mb-4">
+  <div class="card-body">
+    <h5 class="fw-bold text-primary mb-3">Your Bookings</h5>
+    <table class="table table-bordered table-hover align-middle text-center">
+      <thead class="table-primary">
+        <tr>
+          <th>Package Name</th>
+          <th>Date</th>
+          <th>Price</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for booking in bookings %}
+        <tr>
+          <td>{{ booking.package.title }}</td>
+          <td>{{ booking.booking_date.strftime('%Y-%m-%d') }}</td>
+          <td>Rs. {{ booking.package.price }}</td>
+          <td>
+            {% if booking.status == 'Cancelled' %}
+              <span class="badge bg-danger">Cancelled</span>
+            {% elif booking.status == 'Pending' %}
+              <span class="badge bg-warning text-dark">Pending</span>
+            {% else %}
+              <span class="badge bg-success">{{ booking.status }}</span>
+            {% endif %}
+          </td>
+          <td>
+            {% if booking.status != 'Cancelled' %}
+            <form action="{{ url_for('cancel_booking', booking_id=booking.id) }}" method="POST" style="display:inline;">
+              <button type="submit" class="btn btn-sm btn-outline-danger" 
+                onclick="return confirm('Are you sure you want to cancel this booking?');">
+                Cancel
+              </button>
+            </form>
+            {% else %}
+              <span class="text-muted">—</span>
+            {% endif %}
+          </td>
+        </tr>
+        {% else %}
+        <tr>
+          <td colspan="5" class="text-center text-muted">No bookings yet</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<a href="{{ url_for('packages') }}" class="btn btn-primary">Book a New Trip</a>
+{% endblock %}

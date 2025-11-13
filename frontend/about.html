@@ -1,0 +1,25 @@
+{% extends "layout.html" %}
+{% block title %}About Us{% endblock %}
+{% block content %}
+<div class="text-center mb-5">
+  <h2 class="text-primary fw-bold mb-3">About FH Travels</h2>
+  <p class="lead text-muted">We are passionate about making your travel dreams come true.</p>
+</div>
+
+<div class="row align-items-center">
+  <div class="col-md-6 mb-4 mb-md-0">
+    <img src="{{ url_for('static', filename='images/about.jpg') }}" class="img-fluid rounded-4 shadow-sm" alt="About Us">
+  </div>
+  <div class="col-md-6">
+    <p class="text-muted mb-4">
+      FH Travels is a leading travel company offering customized travel experiences for families, friends, and businesses.
+      Since 2021, we have helped hundreds of travelers explore destinations worldwide.
+    </p>
+    <ul class="list-group list-group-flush">
+      <li class="list-group-item border-0"><i class="bi bi-check-circle text-primary me-2"></i> Personalized Packages</li>
+      <li class="list-group-item border-0"><i class="bi bi-check-circle text-primary me-2"></i> 24/7 Customer Support</li>
+      <li class="list-group-item border-0"><i class="bi bi-check-circle text-primary me-2"></i> Trusted by Thousands</li>
+    </ul>
+  </div>
+</div>
+{% endblock %}
